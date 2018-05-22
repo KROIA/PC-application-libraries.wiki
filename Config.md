@@ -7,4 +7,4 @@ The library saves all parameter as std::string, so you have to translate the Typ
 For the reading of the Parameter is it also as std::string defined
 ***
 * [File structure](https://github.com/KROIA/PC-application-libraries/wiki/Config-file-structure)
-* [Function description]()
+* [Function description](https://github.com/KROIA/PC-application-libraries/wiki/Config-class)
