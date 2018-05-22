@@ -1,5 +1,5 @@
 **Wiki**
 
-* [Home](https://github.com/KROIA/PC-application-libraries/wiki/home)
+* [Home](https://github.com/KROIA/PC-application-libraries/wiki)
 ***
 * [Config](https://github.com/KROIA/PC-application-libraries/wiki/Config)
