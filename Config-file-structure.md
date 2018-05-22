@@ -1,6 +1,6 @@
 # File
 ***
-# configFile.txt
+## configFile.txt
 ```
 param1 15
 value2 2.56
